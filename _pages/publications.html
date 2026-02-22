@@ -1,36 +1,164 @@
----
-layout: archive
-title: "Publications"
-permalink: /publications/
-author_profile: true
----
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">---</span></p>
+<p class="p1"><span class="s1">layout: single</span></p>
+<p class="p1"><span class="s1">title: ""</span></p>
+<p class="p1"><span class="s1">permalink: /publications/</span></p>
+<p class="p1"><span class="s1">author_profile: true</span></p>
+<p class="p1"><span class="s1">---</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1">.pub-title {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>font-weight: 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>font-size: 1.05em;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.pub-authors {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>margin-top: 2px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.pub-venue {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>font-style: italic;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>color: #555;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>margin-top: 2px;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.pub-list li {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>margin-bottom: 1.2em;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Refereed Journal Publications&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;ol class="pub-list"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Byzantine-Tolerant Causal Ordering for Unicasts, Multicasts, and Broadcasts&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;A. Misra and A. D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;IEEE Transactions on Parallel and Distributed Systems, Vol. 35, No. 5, pp. 814–828, May 2024.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Detecting Causality in the Presence of Byzantine Processes: The Case of Synchronous Systems&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;Information and Computation, 301, 105212, 2024.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Byzantine-Tolerant Detection of Causality: There Is No Holy Grail&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;Parallel Computing, 124, 103136, 2025.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Impossibility Results for Byzantine-Tolerant State Observation, Synchronization, and Graph Computation Problems&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Ajay D. Kshemkalyani and Anshuman Misra&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;Algorithms, 18(1), 26, 2025.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/ol&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;h2&gt;Refereed Conference Publications&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;ol class="pub-list"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;On Constructing a Byzantine Linearizable SWMR Atomic Register from SWSR Atomic Registers&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Ajay D. Kshemkalyani, Manaswini Piduguralla, Sathya Peri, and Anshuman Misra&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;26th International Conference on Distributed Computing and Networking (ICDCN), 2025.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Towards Stronger Blockchains: Security Against Front-Running Attacks&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;International Conference on Networked Systems (NETYS), 2024.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Solvability of Byzantine Fault-Tolerant Causal Ordering: Synchronous Systems Case&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;ACM/SIGAPP Symposium on Applied Computing (SAC), 2024.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Detecting Causality in the Presence of Byzantine Processes: The Synchronous Systems Case&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;30th International Symposium on Temporal Representation and Reasoning (TIME), 2023.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Byzantine Fault-Tolerant Causal Order Satisfying Strong Safety&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;International Symposium on Stabilizing, Safety, and Security of Distributed Systems (SSS), 2023.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Brief Announcement: Byzantine-Tolerant Detection of Causality in Synchronous Systems&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;International Symposium on Stabilizing, Safety, and Security of Distributed Systems (SSS), 2023.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Byzantine Fault-Tolerant Causal Ordering&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;International Conference on Distributed Computing and Networking (ICDCN), 2023.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Causal Ordering in the Presence of Byzantine Processes&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;IEEE International Conference on Parallel and Distributed Systems (ICPADS), 2022.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Byzantine Fault-Tolerant Causal Broadcast on Incomplete Graphs&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;IEEE International Symposium on Network Computing and Applications (NCA), 2022.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Detecting Causality in the Presence of Byzantine Processes: There Is No Holy Grail&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;IEEE International Symposium on Network Computing and Applications (NCA), 2022.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Causal Ordering Properties of Byzantine Reliable Broadcast Primitives&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;IEEE International Symposium on Network Computing and Applications (NCA), 2022.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;Solvability of Byzantine Fault-Tolerant Causal Ordering Problems&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;International Conference on Networked Systems (NETYS), 2022.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;The Bloom Clock for Causality Testing&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Anshuman Misra and Ajay D. Kshemkalyani&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;Distributed Computing and Internet Technology (ICDCIT), 2021.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;li&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-title"&gt;The Bloom Clock to Characterize Causality in Distributed Systems&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-authors"&gt;Ajay D. Kshemkalyani and Anshuman Misra&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="pub-venue"&gt;Network-Based Information Systems (NBIS), 2021.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/ol&gt;</span></p>
+</body>
+</html>
