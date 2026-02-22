@@ -61,6 +61,18 @@ author_profile: true
 <ol class="pub-list">
 
 <li>
+<div class="pub-title">Deterministic Causal Order Under Byzantine Sybil Tolerance: Techniques and Limitations</div>
+<div class="pub-authors">Ajay D. Kshemkalyani and Anshuman Misra</div>
+<div class="pub-venue">International Symposium on Stabilizing, Safety, and Security of Distributed Systems (SSS), 2025.</div>
+</li>
+
+<li>
+<div class="pub-title">Improving the Hu-Toueg Construction of a Byzantine Linearizable SWMR Register</div>
+<div class="pub-authors">Ajay D. Kshemkalyani, Manaswini Piduguralla, Sathya Peri, and Anshuman Misra</div>
+<div class="pub-venue">International Symposium on Stabilizing, Safety, and Security of Distributed Systems (SSS), 2025.</div>
+</li>
+
+<li>
 <div class="pub-title">On Constructing a Byzantine Linearizable SWMR Atomic Register from SWSR Atomic Registers</div>
 <div class="pub-authors">Ajay D. Kshemkalyani, Manaswini Piduguralla, Sathya Peri, and Anshuman Misra</div>
 <div class="pub-venue">26th International Conference on Distributed Computing and Networking (ICDCN), 2025.</div>
