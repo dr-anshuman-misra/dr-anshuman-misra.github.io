@@ -12,6 +12,9 @@
   #   url: /cv-json/
     
   main:
+  - title: "Home"
+    url: /
+
   - title: "Publications"
     url: /publications/
 
